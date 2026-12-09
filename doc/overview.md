@@ -119,5 +119,6 @@ Kiến trúc và cấu trúc thư mục chi tiết: [structure.md](./structure.m
 | `sci` | Khoa học |
 | `hist_geo` | Lịch sử - Địa lý |
 | `civic` | Giáo dục công dân |
+| `tech` | Công nghệ |
 
 Định nghĩa tại `frontend/constants/tags.ts` và type `TagKey` trong `backend/src/types/domain.ts`.

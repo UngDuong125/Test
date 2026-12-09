@@ -1,7 +1,7 @@
 export type UserRole = 'admin' | 'teacher' | 'student';
 export type UserStatus = 'invited' | 'active' | 'locked' | 'disabled';
 export type AuthTokenType = 'invite' | 'password_reset';
-export type TagKey = 'math' | 'lang' | 'flang' | 'sci' | 'hist_geo' | 'civic';
+export type TagKey = 'math' | 'lang' | 'flang' | 'sci' | 'hist_geo' | 'civic' | 'tech';
 
 export type QuestionType =
   | 'multiple_choice'
@@ -330,7 +330,7 @@ export interface ExpLedgerEntry {
 export const USER_ROLES: UserRole[] = ['admin', 'teacher', 'student'];
 export const USER_STATUSES: UserStatus[] = ['invited', 'active', 'locked', 'disabled'];
 
-export const TAG_KEYS: TagKey[] = ['math', 'lang', 'flang', 'sci', 'hist_geo', 'civic'];
+export const TAG_KEYS: TagKey[] = ['math', 'lang', 'flang', 'sci', 'hist_geo', 'civic', 'tech'];
 
 export const QUESTION_TYPES_MVP: QuestionType[] = [
   'multiple_choice',
@@ -390,6 +390,7 @@ export const SUBJECT_EXP_COLUMNS: Record<TagKey, string> = {
   sci: 'sci_exp',
   hist_geo: 'hist_geo_exp',
   civic: 'civic_exp',
+  tech: 'tech_exp',
 };
 
 /** Spaced-repetition intervals (days) keyed by intervalStep 0..4 */

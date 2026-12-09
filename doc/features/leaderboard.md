@@ -48,7 +48,8 @@ Nếu một attempt được chấm lại, aggregate phải phản ánh đúng p
 		"flang": 10,
 		"sci": 15,
 		"hist_geo": 10,
-		"civic": 5
+		"civic": 5,
+		"tech": 0
 	}
 }
 ```
@@ -69,6 +70,7 @@ Khớp `TAG_MAP` trong `frontend/constants/tags.ts`:
 | `sci` | Khoa học |
 | `hist_geo` | Lịch sử - Địa lý |
 | `civic` | Giáo dục công dân |
+| `tech` | Công nghệ |
 
 ## 6. Kỳ xếp hạng (seasonal) — P4
 

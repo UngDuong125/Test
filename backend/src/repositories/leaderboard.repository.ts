@@ -23,6 +23,7 @@ export interface StudentExpRow {
   sciExp: number;
   histGeoExp: number;
   civicExp: number;
+  techExp: number;
 }
 
 export interface LedgerAggRow {
@@ -32,7 +33,7 @@ export interface LedgerAggRow {
 }
 
 const STUDENT_EXP_COLUMNS =
-  'id, email, username, display_name, leaderboard_hidden, updated_at, math_exp, lang_exp, flang_exp, sci_exp, hist_geo_exp, civic_exp';
+  'id, email, username, display_name, leaderboard_hidden, updated_at, math_exp, lang_exp, flang_exp, sci_exp, hist_geo_exp, civic_exp, tech_exp';
 
 export async function listLeaderboardPeriods(): Promise<LeaderboardPeriod[]> {
   const { data, error } = await getDb()
@@ -82,6 +83,7 @@ export async function listActiveStudentExpRows(): Promise<StudentExpRow[]> {
     sciExp: Number(r.sci_exp ?? 0),
     histGeoExp: Number(r.hist_geo_exp ?? 0),
     civicExp: Number(r.civic_exp ?? 0),
+    techExp: Number(r.tech_exp ?? 0),
   }));
 }
 
@@ -107,6 +109,7 @@ export async function findStudentExpRow(userId: string): Promise<StudentExpRow |
     sciExp: Number(r.sci_exp ?? 0),
     histGeoExp: Number(r.hist_geo_exp ?? 0),
     civicExp: Number(r.civic_exp ?? 0),
+    techExp: Number(r.tech_exp ?? 0),
   };
 }
 
@@ -203,6 +206,7 @@ export async function rebuildAllExpProjections(): Promise<{ updated: number }> {
         sci_exp: totals.sci,
         hist_geo_exp: totals.hist_geo,
         civic_exp: totals.civic,
+        tech_exp: totals.tech,
       })
       .eq('id', s.id);
     if (upErr) throw upErr;
@@ -223,6 +227,7 @@ export async function setSubjectExpAbsolute(
     sci: 'sci_exp',
     hist_geo: 'hist_geo_exp',
     civic: 'civic_exp',
+    tech: 'tech_exp',
   };
   const { error } = await getDb()
     .from('users')

@@ -5,6 +5,7 @@ export const SUBJECT_TAGS = [
   { key: 'sci', label: 'Khoa học' },
   { key: 'hist_geo', label: 'Lịch sử - Địa lý' },
   { key: 'civic', label: 'Giáo dục công dân' },
+  { key: 'tech', label: 'Công nghệ' },
 ] as const;
 
 export type TagKey = (typeof SUBJECT_TAGS)[number]['key'];
