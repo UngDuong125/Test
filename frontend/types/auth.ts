@@ -13,4 +13,4 @@ export interface PublicUser {
   leaderboardHidden?: boolean;
 }
 
-export type TagKey = 'math' | 'lang' | 'flang' | 'sci' | 'hist_geo' | 'civic';
+export type TagKey = 'math' | 'lang' | 'flang' | 'sci' | 'hist_geo' | 'civic' | 'tech';

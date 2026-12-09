@@ -13,7 +13,7 @@ Quyền cụ thể phụ thuộc RBAC; không có role `content_creator` riêng 
 
 ## 3. Question Model
 
-`subjectId` dùng các giá trị `TagKey` (`math`, `lang`, `flang`, `sci`, `hist_geo`, `civic`) — cùng bộ key môn học trong [overview.md](../overview.md#môn-học-tag).
+`subjectId` dùng các giá trị `TagKey` (`math`, `lang`, `flang`, `sci`, `hist_geo`, `civic`, `tech`) — cùng bộ key môn học trong [overview.md](../overview.md#môn-học-tag).
 
 ```json
 {

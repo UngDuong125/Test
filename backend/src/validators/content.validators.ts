@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const tagKeySchema = z.enum(['math', 'lang', 'flang', 'sci', 'hist_geo', 'civic']);
+export const tagKeySchema = z.enum(['math', 'lang', 'flang', 'sci', 'hist_geo', 'civic', 'tech']);
 export const gradeSchema = z.number().int().min(6).max(9);
 export const difficultySchema = z.enum(['easy', 'medium', 'hard']);
 export const questionTypeSchema = z.enum([

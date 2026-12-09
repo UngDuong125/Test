@@ -99,6 +99,7 @@ function rowToSubjectExp(row: StudentExpRow): Record<TagKey, number> {
     sci: row.sciExp,
     hist_geo: row.histGeoExp,
     civic: row.civicExp,
+    tech: row.techExp,
   };
 }
 

@@ -34,6 +34,7 @@ Không dùng Prisma / ORM — truy vấn qua Supabase JS client với **service 
 | `sci_exp` | int | EXP Khoa học |
 | `hist_geo_exp` | int | EXP Lịch sử - Địa lý |
 | `civic_exp` | int | EXP Giáo dục công dân |
+| `tech_exp` | int | EXP Công nghệ |
 | `created_at` | timestamptz | |
 
 Seed mẫu nên dùng email admin đã xác nhận; không seed mật khẩu plaintext. Chi tiết luồng mời và mật khẩu tạm xem [Authentication & Authorization](features/authentication-and-authorization.md).

@@ -11,7 +11,7 @@ function viewer(role: PublicUser['role'], id = `${role}-1`): PublicUser {
   return { id, role } as PublicUser;
 }
 
-const subjectExp = { math: 0, lang: 0, flang: 0, sci: 0, hist_geo: 0, civic: 0 };
+const subjectExp = { math: 0, lang: 0, flang: 0, sci: 0, hist_geo: 0, civic: 0, tech: 0 };
 
 const ranked: LeaderboardEntry[] = [
   { rank: 1, userId: 's1', displayName: 'An', username: 'an', email: 'an@x.vn', totalExp: 30, subjectExp },

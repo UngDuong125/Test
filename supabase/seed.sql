@@ -12,7 +12,8 @@ INSERT INTO public.subjects (id, label) VALUES
   ('flang', 'Ngoại ngữ'),
   ('sci', 'Khoa học'),
   ('hist_geo', 'Lịch sử - Địa lý'),
-  ('civic', 'Giáo dục công dân')
+  ('civic', 'Giáo dục công dân'),
+  ('tech', 'Công nghệ')
 ON CONFLICT (id) DO UPDATE SET label = EXCLUDED.label;
 
 -- Leaderboard academic periods (example 2026–2027)
