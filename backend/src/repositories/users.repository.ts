@@ -217,6 +217,7 @@ const EXP_COLUMN_BY_SUBJECT: Record<string, string> = {
   hist_geo: 'hist_geo_exp',
   civic: 'civic_exp',
   tech: 'tech_exp',
+  info: 'info_exp',
 };
 
 /** Adjust subject EXP projection by delta (can be negative for regrade). Clamps at 0. */

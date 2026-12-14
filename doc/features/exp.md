@@ -74,6 +74,7 @@ Legacy (`PATCH /api/quizzes`, cập nhật trực tiếp `users.*_exp`) đã b�
 | `hist_geo` | `hist_geo_exp` |
 | `civic` | `civic_exp` |
 | `tech` | `tech_exp` |
+| `info` | `info_exp` |
 
 Tag không hợp lệ phải bị từ chối hoặc được ánh xạ qua policy rõ ràng; không tự động dồn vào `math_exp`.
 

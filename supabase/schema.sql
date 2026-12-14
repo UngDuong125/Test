@@ -50,6 +50,7 @@ CREATE TABLE public.users (
   hist_geo_exp integer NOT NULL DEFAULT 0 CHECK (hist_geo_exp >= 0),
   civic_exp integer NOT NULL DEFAULT 0 CHECK (civic_exp >= 0),
   tech_exp integer NOT NULL DEFAULT 0 CHECK (tech_exp >= 0),
+  info_exp integer NOT NULL DEFAULT 0 CHECK (info_exp >= 0),
   leaderboard_hidden boolean NOT NULL DEFAULT false,
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),

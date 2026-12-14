@@ -30,6 +30,7 @@ Types TypeScript: `backend/src/types/domain.ts`. Migration: [`supabase/migration
 | `hist_geo_exp` | int | Projection |
 | `civic_exp` | int | Projection |
 | `tech_exp` | int | Projection |
+| `info_exp` | int | Projection |
 | `leaderboard_hidden` | boolean | Học sinh tự ẩn khỏi bảng xếp hạng công khai; default false |
 | `created_at` | timestamptz | |
 | `updated_at` | timestamptz | |
